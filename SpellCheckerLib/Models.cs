@@ -18,8 +18,8 @@ namespace SpellCheckerLib
 
     public class Stats
     {
-        public int TotalWords { get; set; }
-        public int ErrorCount { get; set; }
-        public int CorrectPercent { get; set; }
+        public int TotalWords { get; set; }//Количество слов
+        public int ErrorCount { get; set; }//Количество ошибок
+        public int CorrectPercent { get; set; }//Процент успеха
     }
 }
